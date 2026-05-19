@@ -174,7 +174,7 @@ jobs:
         run: find artifacts -type f \( -name "*.apk" -o -name "*.aab" -o -name "*.ipa" \) | sort
 
       - name: 创建 GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           name: "万象Chat Mobile v${{ github.run_number }}"
           tag_name: "mobile-v${{ github.run_number }}"
